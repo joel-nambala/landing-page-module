@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "Landing page made with node modules and npm packages",
   "scripts": {
-    "start": "parcel index.html",
-    "build": "parcel build index.html"
+    "start": "node init && parcel index.html",
+    "build": "node init && parcel build index.html"
   },
   "repository": {
     "type": "git",
